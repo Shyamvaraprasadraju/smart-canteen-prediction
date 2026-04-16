@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+venv/
+
+# Build output
+dist/
+build/
+.vite/
+
+# Environment files
+.env
+*.env.local
+
+# ML artifacts
+ml-model/model.pkl
+ml-model/encoder_maps.json
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
